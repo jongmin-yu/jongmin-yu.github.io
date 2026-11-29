@@ -14,6 +14,7 @@
       <a href="#publications" data-i18n="pubs"></a>
       <a href="#education" data-i18n="education"></a>
       <a href="#career" data-i18n="career"></a>
+      <a href="#outreach" data-i18n="outreach"></a>
       <a href="#contact" data-i18n="contact"></a>
       <span class="spacer"></span>
       <div class="lang" role="group" aria-label="Language">
@@ -40,6 +41,9 @@
     <section id="publications">
       <h2 data-i18n="pubs"></h2>
       <div class="metrics" id="metrics"></div>
+      <p class="scholar-link">
+        <a href="https://scholar.google.com/citations?user=a239GDoAAAAJ&amp;hl=en" target="_blank" rel="noopener" data-i18n="scholarAll"></a>
+      </p>
       <h3 data-i18n="journals"></h3>
       <div class="toolbar">
         <span class="meta" id="pub-meta"></span>
@@ -53,10 +57,6 @@
       </div>
       <ol class="pubs" id="pub-list"></ol>
       <button type="button" class="more" id="more" hidden></button>
-      <div id="conf-block">
-        <h3 data-i18n="conferences"></h3>
-        <ol class="pubs" id="conf-list"></ol>
-      </div>
       <div id="proj-block">
         <h3 data-i18n="projects"></h3>
         <div id="proj-list"></div>
@@ -72,10 +72,24 @@
       <h2 data-i18n="career"></h2>
       <h3 data-i18n="employment"></h3>
       <div id="emp-list"></div>
-      <h3 data-i18n="activities"></h3>
-      <div id="act-list"></div>
       <h3 data-i18n="awards"></h3>
       <ul class="bullets" id="award-list"></ul>
+    </section>
+
+    <section id="outreach">
+      <h2 data-i18n="outreach"></h2>
+      <h3 data-i18n="media"></h3>
+      <div class="toolbar">
+        <span class="meta" id="news-meta"></span>
+        <span class="news-filters">
+          <select id="news-year" aria-label="Year"></select>
+          <input type="search" id="news-q" data-i18n-ph="newsSearch">
+        </span>
+      </div>
+      <ol class="news" id="news-list"></ol>
+      <button type="button" class="more" id="news-more" hidden></button>
+      <h3 data-i18n="activities"></h3>
+      <div id="act-list"></div>
     </section>
 
     <section id="contact">
@@ -85,7 +99,6 @@
 
     <section id="cv-download">
       <h2 data-i18n="cvTitle"></h2>
-      <p class="meta" data-i18n="cvNote"></p>
       <div class="cv-buttons">
         <a class="cv-btn" href="cv/CV_Jongmin_Yu_KO.pdf" download data-i18n="cvKo"></a>
         <a class="cv-btn" href="cv/CV_Jongmin_Yu_EN.pdf" download data-i18n="cvEn"></a>
