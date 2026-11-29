@@ -4,26 +4,30 @@
   const UI = {
     ko: {
       about: "소개", themes: "주 연구주제", pubs: "연구 실적", education: "학력", career: "경력", contact: "연락처",
-      journals: "학술논문", conferences: "학술대회 발표", projects: "정책보고서 및 연구용역",
-      employment: "주요 경력", activities: "대외활동", awards: "수상경력",
+      journals: "학술논문", projects: "정책보고서 및 연구용역", scholarAll: "Google Scholar에서 전체 실적 보기 ↗",
+      outreach: "대외활동", media: "언론 보도·출연", newsSearch: "제목·언론사 검색", allYears: "전체 연도", video: "영상",
+      newsCount: (n) => `${n}건`, newsMore: (n) => `${n}건 더 보기`,
+      employment: "주요 경력", activities: "위원회·자문 활동", awards: "수상경력",
       citations: "총 피인용", hIndex: "h-index", i10: "i10-index",
       sort: "정렬", sortYear: "최신순", sortCites: "피인용순",
       updated: "마지막 갱신", source: "출처", empty: "아직 표시할 연구 실적이 없습니다.",
       more: (n) => `나머지 ${n}건 더 보기`, less: "접기", cited: "피인용",
-      cvTitle: "CV 내려받기", cvNote: "홈페이지의 경력·연구 실적이 바뀌면 CV도 자동으로 다시 만들어집니다.",
+      cvTitle: "CV 내려받기",
       cvKo: "국문 CV (PDF)", cvEn: "English CV (PDF)",
       footer: (y) => `© ${y} · GitHub Pages로 운영`,
       count: (n) => `총 ${n}편`
     },
     en: {
       about: "About", themes: "Research Interests", pubs: "Publications", education: "Education", career: "Career", contact: "Contact",
-      journals: "Published Academic Papers", conferences: "Conference Presentations", projects: "Policy Reports & Funded Projects",
-      employment: "Employment", activities: "Activities", awards: "Awards",
+      journals: "Published Academic Papers", projects: "Policy Reports & Funded Projects", scholarAll: "All publications on Google Scholar ↗",
+      outreach: "Outreach", media: "Media Coverage", newsSearch: "Search title or outlet", allYears: "All years", video: "Video",
+      newsCount: (n) => `${n} items`, newsMore: (n) => `Show ${n} more`,
+      employment: "Employment", activities: "Committees & Advisory Roles", awards: "Awards",
       citations: "Citations", hIndex: "h-index", i10: "i10-index",
       sort: "Sort", sortYear: "Newest", sortCites: "Most cited",
       updated: "Last updated", source: "Source", empty: "No publications to show yet.",
       more: (n) => `Show ${n} more`, less: "Show less", cited: "cited",
-      cvTitle: "Download CV", cvNote: "The CV is rebuilt automatically whenever the career or publication data on this site change.",
+      cvTitle: "Download CV",
       cvKo: "국문 CV (PDF)", cvEn: "English CV (PDF)",
       footer: (y) => `© ${y} · Hosted on GitHub Pages`,
       count: (n) => `${n} papers`
@@ -31,7 +35,9 @@
   };
 
   const PAGE_SIZE = 15;
-  const state = { lang: "ko", profile: null, pubs: null, sort: "year", expanded: false };
+  const NEWS_PAGE = 20;
+  const state = { lang: "ko", profile: null, pubs: null, sort: "year", expanded: false,
+                  news: [], newsYear: "", newsQ: "", newsShown: NEWS_PAGE };
 
   // ---- helpers --------------------------------------------------------
   const $ = (id) => document.getElementById(id);
@@ -91,6 +97,7 @@
   function renderStatic() {
     document.documentElement.lang = state.lang;
     document.querySelectorAll("[data-i18n]").forEach((n) => { n.textContent = t(n.dataset.i18n); });
+    document.querySelectorAll("[data-i18n-ph]").forEach((n) => { n.placeholder = t(n.dataset.i18nPh); });
     document.querySelectorAll(".lang button").forEach((b) =>
       b.setAttribute("aria-pressed", String(b.dataset.lang === state.lang)));
     $("footer").textContent = t("footer", new Date().getFullYear());
@@ -144,12 +151,10 @@
     const data = state.pubs;
     const metrics = $("metrics"); clear(metrics);
     const list = $("pub-list"); clear(list);
-    const confList = $("conf-list"); clear(confList);
     const more = $("more");
 
     const all = (data && Array.isArray(data.items)) ? data.items.slice() : [];
     const items = all.filter((x) => x.kind !== "conference");
-    const confs = all.filter((x) => x.kind === "conference");
 
     if (data && data.metrics) {
       [["citations", data.metrics.citations], ["hIndex", data.metrics.h_index], ["i10", data.metrics.i10_index]]
@@ -180,14 +185,62 @@
       more.hidden = rest <= 0;
       if (rest > 0) more.textContent = state.expanded ? t("less") : t("more", rest);
     }
-
-    confs.sort((a, b) => when(b) - when(a)).forEach((it) => confList.append(pubNode(it)));
-    $("conf-block").hidden = confs.length === 0;
   }
 
-  function renderAll() { renderStatic(); renderProfile(); renderPubs(); }
+  // ---- press board (data/news.tsv: date, outlet, title, url) ------------
+  function parseNews(text) {
+    return String(text || "").split(/\r?\n/).slice(1)
+      .map((line) => line.split("\t"))
+      .filter((c) => c.length === 4 && /^\d{4}-\d{2}-\d{2}$/.test(c[0]))
+      .map(([date, outlet, title, url]) => ({ date, outlet, title, url }))
+      .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  }
+
+  function renderNews() {
+    const sel = $("news-year");
+    const years = [...new Set(state.news.map((n) => n.date.slice(0, 4)))];
+    clear(sel);
+    sel.append(el("option", { value: "", text: t("allYears") }));
+    years.forEach((y) => sel.append(el("option", { value: y, text: y })));
+    sel.value = state.newsYear;
+
+    const q = state.newsQ.trim().toLowerCase();
+    const rows = state.news.filter((n) =>
+      (!state.newsYear || n.date.startsWith(state.newsYear)) &&
+      (!q || (n.title + " " + n.outlet).toLowerCase().includes(q)));
+    $("news-meta").textContent = t("newsCount", rows.length);
+
+    const list = $("news-list"); clear(list);
+    rows.slice(0, state.newsShown).forEach((n) => {
+      const href = safeUrl(n.url);
+      const title = href ? el("a", { href, target: "_blank", rel: "noopener", text: n.title })
+                         : document.createTextNode(n.title);
+      const video = /youtube\.com|youtu\.be/.test(n.url) ? el("span", { class: "badge", text: t("video") }) : null;
+      list.append(el("li", null,
+        el("span", { class: "ndate", text: n.date.replaceAll("-", ".") }),
+        el("span", { class: "noutlet", text: n.outlet }),
+        el("span", { class: "ntitle" }, title, video)));
+    });
+    const rest = rows.length - state.newsShown;
+    const more = $("news-more");
+    more.hidden = rest <= 0;
+    if (rest > 0) more.textContent = t("newsMore", Math.min(rest, NEWS_PAGE));
+  }
+
+  function renderAll() { renderStatic(); renderProfile(); renderPubs(); renderNews(); }
 
   // ---- data -----------------------------------------------------------
+  async function loadText(path) {
+    try {
+      const r = await fetch(path, { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      return await r.text();
+    } catch (e) {
+      console.warn("Failed to load", path, e);
+      return "";
+    }
+  }
+
   async function load(path) {
     try {
       const r = await fetch(path, { cache: "no-cache" });
@@ -209,9 +262,15 @@
       b.addEventListener("click", () => { state.lang = b.dataset.lang; storeLang(state.lang); renderAll(); }));
     $("sort").addEventListener("change", (e) => { state.sort = e.target.value; renderPubs(); });
     $("more").addEventListener("click", () => { state.expanded = !state.expanded; renderPubs(); });
+    $("news-year").addEventListener("change", (e) => { state.newsYear = e.target.value; state.newsShown = NEWS_PAGE; renderNews(); });
+    $("news-q").addEventListener("input", (e) => { state.newsQ = e.target.value; state.newsShown = NEWS_PAGE; renderNews(); });
+    $("news-more").addEventListener("click", () => { state.newsShown += NEWS_PAGE; renderNews(); });
 
     renderStatic();
-    [state.profile, state.pubs] = await Promise.all([load("data/profile.json"), load("data/publications.json")]);
+    let newsText;
+    [state.profile, state.pubs, newsText] = await Promise.all(
+      [load("data/profile.json"), load("data/publications.json"), loadText("data/news.tsv")]);
+    state.news = parseNews(newsText);
     renderAll();
   }
 
