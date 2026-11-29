@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academic Homepage</title>
+  <meta name="description" content="Academic homepage">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <nav class="nav" aria-label="Sections">
+      <a href="#about" data-i18n="about"></a>
+      <a href="#publications" data-i18n="pubs"></a>
+      <a href="#cv" data-i18n="cv"></a>
+      <a href="#contact" data-i18n="contact"></a>
+      <span class="spacer"></span>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ko">KO</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <h1 id="name"></h1>
+      <p class="title" id="title"></p>
+      <p class="affil" id="affiliation"></p>
+      <p class="bio" id="bio"></p>
+      <ul class="links" id="links"></ul>
+    </section>
+
+    <section id="interests">
+      <h2 data-i18n="interests"></h2>
+      <ul class="chips" id="interest-list"></ul>
+    </section>
+
+    <section id="publications">
+      <h2 data-i18n="pubs"></h2>
+      <div class="metrics" id="metrics"></div>
+      <div class="toolbar">
+        <span class="meta" id="pub-meta"></span>
+        <label class="sort">
+          <span data-i18n="sort"></span>
+          <select id="sort">
+            <option value="year" data-i18n="sortYear"></option>
+            <option value="cites" data-i18n="sortCites"></option>
+          </select>
+        </label>
+      </div>
+      <ol class="pubs" id="pub-list"></ol>
+      <button type="button" class="more" id="more" hidden></button>
+    </section>
+
+    <section id="cv">
+      <h2 data-i18n="cv"></h2>
+      <div id="cv-body"></div>
+    </section>
+
+    <section id="contact">
+      <h2 data-i18n="contact"></h2>
+      <p id="contact-body"></p>
+    </section>
+  </main>
+
+  <footer>
+    <span id="footer"></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
