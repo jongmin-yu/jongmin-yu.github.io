@@ -1,366 +1,317 @@
 [
   {
     "year": 2025,
-    "month": 12,
     "kind": "journal",
     "title": "출력제한 전력의 가치화: 암호화폐 채굴을 통한 계통 유연성 확보",
-    "title_en": "Valuing Curtailed Electricity: Securing Grid Flexibility through Cryptocurrency Mining",
-    "venue": "한국기후변화학회지"
+    "apa": "유종민, & 이서진. (2025). 출력제한 전력의 가치화: 암호화폐 채굴을 통한 계통 유연성 확보. *한국기후변화학회지*, *16*(6), 1281–1291."
   },
   {
     "year": 2025,
-    "month": 12,
-    "kind": "journal",
-    "title": "국제유가 및 식량가격 충격과 인플레이션: 기대인플레이션을 통한 2차효과 분석",
-    "title_en": "International Oil and Food Price Shocks and Inflation: Second-Round Effects through Inflation Expectations",
-    "venue": "자원환경경제연구"
-  },
-  {
-    "year": 2025,
-    "month": 12,
-    "kind": "journal",
-    "title": "배출권거래제 내 유상할당의 본질과 시장가격과의 비연계성 규명",
-    "title_en": "The Nature of Auctioned Allocation in the ETS and Its Non-Linkage to Market Prices",
-    "venue": "자원환경경제연구"
-  },
-  {
-    "year": 2025,
-    "month": 9,
-    "kind": "journal",
-    "title": "Internal carbon leakage: Inclusion threshold effect in the Regional Greenhouse Gas Initiative (RGGI)",
-    "venue": "Journal of Cleaner Production"
-  },
-  {
-    "year": 2025,
-    "month": 6,
-    "kind": "journal",
-    "title": "RE100 부상 속의 RPS 시장 안정성: 현물시장의 역할과 정책적 시사점",
-    "title_en": "RPS Market Stability amid the Rise of RE100: The Role of the Spot Market and Policy Implications",
-    "venue": "자원환경경제연구"
-  },
-  {
-    "year": 2025,
-    "month": 5,
     "kind": "journal",
     "title": "Trading volume-based regulation in cap-and-trade programmes: numeric analysis in South Korea",
-    "venue": "Applied Economics"
+    "apa": "Yu, J., & Kim, J. (2025). Trading volume-based regulation in cap-and-trade programmes: Numeric analysis in South Korea. *Applied Economics*, 1–17."
   },
   {
     "year": 2025,
-    "month": 5,
+    "kind": "journal",
+    "title": "RE100 부상 속의 RPS 시장 안정성: 현물시장의 역할과 정책적 시사점",
+    "apa": "이서진, & 유종민. (2025). RE100 부상 속의 RPS 시장 안정성: 현물시장의 역할과 정책적 시사점. *자원·환경경제연구*, *34*(2), 179–198."
+  },
+  {
+    "year": 2025,
+    "kind": "journal",
+    "title": "Internal carbon leakage: Inclusion threshold effect in the Regional Greenhouse Gas Initiative (RGGI)",
+    "apa": "Lee, J., & Yu, J. (2025). Internal carbon leakage: Inclusion threshold effect in the Regional Greenhouse Gas Initiative (RGGI). *Journal of Cleaner Production*, *525*, 146437."
+  },
+  {
+    "year": 2025,
+    "kind": "journal",
+    "title": "배출권거래제 내 유상할당의 본질과 시장가격과의 비연계성 규명",
+    "apa": "유종민, & 이서진. (2025). 배출권거래제 내 유상할당의 본질과 시장가격과의 비연계성 규명. *자원·환경경제연구*, *34*(4), 513–540."
+  },
+  {
+    "year": 2025,
+    "kind": "journal",
+    "title": "국제유가 및 식량가격 충격과 인플레이션: 기대인플레이션을 통한 2차효과 분석",
+    "apa": "이서진, & 유종민. (2025). 국제유가 및 식량가격 충격과 인플레이션: 기대인플레이션을 통한 2차효과 분석. *자원·환경경제연구*, *34*(4), 423–447."
+  },
+  {
+    "year": 2025,
     "kind": "journal",
     "title": "분산전원 활성화에 따른 전남지역 RE100 산업단지 유치 효과",
-    "title_en": "Effects of Attracting RE100 Industrial Complexes in Jeonnam under Distributed Generation Expansion",
-    "venue": "지역개발연구 (The Studies in Regional Development)"
+    "apa": "김진태, 유종민, 최열매, & 김지태. (2025). 분산전원 활성화에 따른 전남지역 RE100 산업단지 유치 효과. *지역개발연구*, *57*(1), 183–206."
   },
   {
     "year": 2025,
-    "month": 3,
-    "kind": "journal",
-    "title": "환경급전제도 시행과 평가: 탄소 시장의 충격 전이효과 분석",
-    "title_en": "Implementation and Evaluation of Environmental Dispatch: Shock Spillover Effects in the Carbon Market",
-    "venue": "자원환경경제연구"
-  },
-  {
-    "year": 2025,
-    "month": 2,
     "kind": "journal",
     "title": "Equal burdens, greater reductions: free allocation beats auctioning in emissions trading schemes",
-    "venue": "Applied Economics Letters"
+    "apa": "Yu, J., & Lee, S. (2025). Equal burdens, greater reductions: Free allocation beats auctioning in emissions trading schemes. *Applied Economics Letters*, 1–5."
   },
   {
-    "year": 2023,
-    "month": 12,
+    "year": 2025,
     "kind": "journal",
-    "title": "국제원자재 가격의 국내 인플레이션 전이 효과: 비대칭성과 2차 효과 분석",
-    "title_en": "Pass-Through of International Commodity Prices to Domestic Inflation: Asymmetry and Second-Round Effects",
-    "venue": "산업연구(JIET)"
+    "title": "환경급전제도 시행과 평가: 탄소 시장의 충격 전이효과 분석",
+    "apa": "이서진, & 유종민. (2025). 환경급전제도 시행과 평가: 탄소 시장의 충격 전이효과 분석. *자원·환경경제연구*, *34*(1), 55–78."
   },
   {
     "year": 2023,
-    "month": 9,
     "kind": "journal",
     "title": "배출권거래제 2차 계획기간 중 이월한도 정책에 대한 비선형최적화 분석",
-    "title_en": "Nonlinear Optimization Analysis of the Banking Limit Policy in the Second Phase of the ETS",
-    "venue": "자원환경경제연구"
+    "apa": "유종민, & 이서진. (2023). 배출권거래제 2차 계획기간 중 이월한도 정책에 대한 비선형최적화 분석. *자원·환경경제연구*, *32*(3), 149–166."
   },
   {
-    "year": 2022,
-    "month": 9,
+    "year": 2023,
     "kind": "journal",
-    "title": "Linear or Nonlinear? Investigation an Affect of Public Subsidies on SMEs R&D Investment",
-    "venue": "Journal of the Knowledge Economy"
-  },
-  {
-    "year": 2022,
-    "month": 4,
-    "kind": "journal",
-    "title": "Sources of Trade Balance Dynamics in Korea",
-    "venue": "Journal of Korea Trade"
-  },
-  {
-    "year": 2022,
-    "kind": "journal",
-    "title": "예측오차의 확률분포에 기반한 국제유가 불확실성 분석",
-    "title_en": "Analysis of International Oil Price Uncertainty Based on the Probability Distribution of Forecast Errors",
-    "venue": "에너지경제연구"
-  },
-  {
-    "year": 2022,
-    "kind": "journal",
-    "title": "신재생에너지의무화 공급인증서의 양방향 거래방식이 현물시장에 미치는 영향",
-    "title_en": "Effects of Two-Way Trading of RPS Certificates on the Spot Market",
-    "venue": "환경정책"
+    "title": "국제원자재 가격의 국내 인플레이션 전이 효과: 비대칭성과 2차 효과 분석",
+    "apa": "이서진, & 유종민. (2023). 국제원자재 가격의 국내 인플레이션 전이 효과: 비대칭성과 2차 효과 분석. *산업연구(JIET)*, *7*(2), 30–59."
   },
   {
     "year": 2022,
     "kind": "journal",
     "title": "연료전환을 위한 탄소가격 반영 정책 비교분석",
-    "title_en": "Comparative Analysis of Carbon Price Reflection Policies for Fuel Switching",
-    "venue": "한국기후변화학회지"
+    "apa": "유종민, & 이서진. (2022). 연료전환을 위한 탄소가격 반영 정책 비교분석. *한국기후변화학회지*, *13*(3), 365–372.",
+    "apa_en": "유종민, & 이서진. (2022). Comparative analysis of policies reflecting carbon prices for fuel conversion. *한국기후변화학회지*, *13*(3), 365–372."
   },
   {
     "year": 2022,
     "kind": "journal",
-    "title": "REC 명목가치 하락으로 인한 양적 통제장치로서의 RPS 왜곡",
-    "title_en": "Distortion of the RPS as a Quantity Control Device Caused by the Decline in Nominal REC Value",
-    "venue": "자원환경경제연구"
+    "title": "신재생에너지의무화 공급인증서의 양방향 거래방식이 현물시장에 미치는 영향",
+    "apa": "유종민, & 이서진. (2022). 신재생에너지의무화 공급인증서의 양방향 거래방식이 현물시장에 미치는 영향. *환경정책*, *30*(1), 153–174.",
+    "apa_en": "유종민, & 이서진. (2022). Two-way transaction effect in renewable-energy-certificate spot market. *환경정책*, *30*(1), 153–174."
   },
   {
     "year": 2022,
     "kind": "journal",
     "title": "재생에너지 발전 확대에 따른 전력계통한계가격의 변화",
-    "title_en": "Changes in System Marginal Price Following Expansion of Renewable Generation",
-    "venue": "자원환경경제연구"
+    "apa": "이서진, & 유종민. (2022). 재생에너지 발전 확대에 따른 전력계통한계가격의 변화. *자원·환경경제연구*, *31*(2), 141–163.",
+    "apa_en": "이서진, & 유종민. (2022). The impact of renewable energy generation on the level and volatility of electricity price: The case of Korea. *자원·환경경제연구*, *31*(2), 141–163."
   },
   {
-    "year": 2021,
-    "month": 3,
+    "year": 2022,
     "kind": "journal",
-    "title": "Internal Carbon Financing with Transferable Offsets from Renewable Portfolio Standard",
-    "venue": "The Energy Journal"
+    "title": "예측오차의 확률분포에 기반한 국제유가 불확실성 분석",
+    "apa": "이서진, & 유종민. (2022). 예측오차의 확률분포에 기반한 국제유가 불확실성 분석. *에너지경제연구*, *21*(1), 87–113.",
+    "apa_en": "이서진, & 유종민. (2022). Causes and consequences of oil price uncertainty. *에너지경제연구*, *21*(1), 87–113."
+  },
+  {
+    "year": 2022,
+    "kind": "journal",
+    "title": "REC 명목가치 하락으로 인한 양적 통제장치로서의 RPS 왜곡",
+    "apa": "유종민, & 이재석. (2022). REC 명목가치 하락으로 인한 양적 통제장치로서의 RPS 왜곡. *자원·환경경제연구*, *31*(1), 51–83.",
+    "apa_en": "유종민, & 이재석. (2022). REC distortion as a quantitative control policy due to REC depreciation. *자원·환경경제연구*, *31*(1), 51–83."
+  },
+  {
+    "year": 2022,
+    "kind": "journal",
+    "title": "Linear or Nonlinear? Investigation an Affect of Public Subsidies on SMEs R&D Investment",
+    "apa": "Kiman, K., & Jongmin, Y. (2022). Linear or nonlinear? Investigation an affect of public subsidies on SMEs R&D investment. *Journal of the Knowledge Economy*, 1–28."
+  },
+  {
+    "year": 2022,
+    "kind": "journal",
+    "title": "Sources of Trade Balance Dynamics in Korea",
+    "apa": "Sources of trade balance dynamics in Korea. (2022). *Journal of Korea Trade*, *26*(2), 21–44."
   },
   {
     "year": 2021,
     "kind": "journal",
     "title": "Investment Sensitivity: The Level Effects of Interest Rate and Uncertainty",
-    "venue": "Academy of Entrepreneurship Journal"
+    "apa": "Lee, S., & Yu, J. (2021). Investment sensitivity: The level effects of interest rate and uncertainty. *Academy of Entrepreneurship Journal*, *27*(4), 1–8."
   },
   {
     "year": 2021,
     "kind": "journal",
     "title": "재생에너지 정책과 온실가스 감축분의 배출권 재활용 논쟁",
-    "title_en": "Renewable Energy Policy and the Debate over Recycling Emission Reductions as Allowances",
-    "venue": "환경정책"
+    "apa": "유종민. (2021). 재생에너지 정책과 온실가스 감축분의 배출권 재활용 논쟁. *환경정책*, *29*(2), 79–98.",
+    "apa_en": "유종민. (2021). Reusing renewable credits under RPS/RE100 in ETS as offsets. *환경정책*, *29*(2), 79–98."
   },
   {
-    "year": 2020,
-    "month": 6,
+    "year": 2021,
     "kind": "journal",
-    "title": "Carbon price interaction between allocated permits and generated offsets",
-    "venue": "Operational Research"
+    "title": "Internal Carbon Financing with Transferable Offsets from Renewable Portfolio Standard",
+    "apa": "Yu, J., & Kim, H. S. (2021). Internal carbon financing with transferable offsets from renewable portfolio standard. *The Energy Journal*, *42*(2)."
   },
   {
     "year": 2020,
     "kind": "journal",
     "title": "공공 재정지원은 기업의 외부협력을 촉진하는가? : 정책 효과에 대한 전유성의 영향",
-    "title_en": "Do Public Subsidies Promote Firms' External Collaboration? The Effect of Appropriability on Policy Effectiveness",
-    "venue": "사회과학연구"
-  },
-  {
-    "year": 2020,
-    "kind": "journal",
-    "title": "온실가스 배출권 이월제한이 배출권가격에 미친 효과",
-    "title_en": "Effect of Banking Restrictions on Emission Allowance Prices",
-    "venue": "한국기후변화학회지"
+    "apa": "김기만, & 유종민. (2020). 공공 재정지원은 기업의 외부협력을 촉진하는가?: 정책 효과에 대한 전유성의 영향. *사회과학연구*, *46*(2), 53–86.",
+    "apa_en": "김기만, & 유종민. (2020). Do public subsidies promote firm collaboration?: An impact of the appropriability on a policy effect. *사회과학연구*, *46*(2), 53–86."
   },
   {
     "year": 2019,
-    "month": 9,
-    "kind": "journal",
-    "title": "Does Air Pollution Affect Consumption Behavior? Evidence from Korean Retail Sales",
-    "venue": "Asian Economic Journal"
-  },
-  {
-    "year": 2019,
-    "month": 6,
     "kind": "journal",
     "title": "Heterogenous Energy Consumption Behavior by Firm Size: Evidence from Korean Environmental Regulations",
-    "venue": "Sustainability"
+    "apa": "Lee, J., & Yu, J. (2019). Heterogenous energy consumption behavior by firm size: Evidence from Korean environmental regulations. *Sustainability*, *11*(11), 3226."
+  },
+  {
+    "year": 2019,
+    "kind": "journal",
+    "title": "Does Air Pollution Affect Consumption Behavior? Evidence from Korean Retail Sales",
+    "apa": "Kang, H., Suh, H., & Yu, J. (2019). Does air pollution affect consumption behavior? Evidence from Korean retail sales. *Asian Economic Journal*, *33*(3), 235–251."
   },
   {
     "year": 2019,
     "kind": "journal",
     "title": "1기 배출권거래제로 인한 국내 산업의 탄소누출 가능성 분석: 수리적 분석 모형 적용",
-    "title_en": "Analysis of Carbon Leakage Potential in Korean Industry under Phase 1 of the ETS: A Mathematical Model Approach",
-    "venue": "환경정책"
+    "apa": "홍종호, 유종민, & 김지태. (2019). 1기 배출권거래제로 인한 국내 산업의 탄소누출 가능성 분석: 수리적 분석 모형 적용. *환경정책*, *27*(1), 55–78.",
+    "apa_en": "홍종호, 유종민, & 김지태. (2019). The analysis of carbon leakage possibility in domestic industry due to emission trading system: Using a numerical analytic model. *환경정책*, *27*(1), 55–78."
   },
   {
     "year": 2019,
     "kind": "journal",
     "title": "한국 배출권거래제 1차 계획기간 중 배출권 차입한도 효과 분석",
-    "title_en": "Effects of the Borrowing Limit in Phase 1 of the Korean ETS",
-    "venue": "한국기후변화학회지"
+    "apa": "유종민, & 이지웅. (2019). 한국 배출권거래제 1차 계획기간 중 배출권 차입한도 효과 분석. *한국기후변화학회지*, *10*(1), 71–78.",
+    "apa_en": "유종민, & 이지웅. (2019). The effects of a borrowing limit policy during the first compliance period of the Korean ETS. *한국기후변화학회지*, *10*(1), 71–78."
   },
   {
-    "year": 2018,
+    "year": 2019,
     "kind": "journal",
-    "title": "Optimal Design of a Politically Feasible Environmental Regulation",
-    "venue": "Korean Economic Review"
+    "title": "온실가스 배출권 이월제한이 배출권가격에 미친 효과",
+    "apa": "유종민, & 이지웅. (2019). 온실가스 배출권 이월제한이 배출권가격에 미친 효과. *한국기후변화학회지*, *11*(3), 177–186.",
+    "apa_en": "유종민, & 이지웅. (2019). The effectiveness of allowance banking restriction rules in the Korean emissions trading scheme. *한국기후변화학회지*, *11*(3), 177–186."
   },
   {
     "year": 2018,
     "kind": "journal",
     "title": "Crowding Out in a Dual Currency Regime? Digital Versus Fiat Currency",
-    "venue": "Emerging Markets Finance and Trade"
+    "apa": "Hong, K., Park, K., & Yu, J. (2018). Crowding out in a dual currency regime? Digital versus fiat currency. *Emerging Markets Finance and Trade*, *54*(11), 2495–2515."
   },
   {
     "year": 2018,
     "kind": "journal",
     "title": "The effect of the penalty system on market prices in the Korea ETS",
-    "venue": "Carbon Management"
+    "apa": "Kim, W., & Yu, J. (2018). The effect of the penalty system on market prices in the Korea ETS. *Carbon Management*, *9*(2), 145–154."
   },
   {
-    "year": 2017,
-    "month": 12,
+    "year": 2018,
     "kind": "journal",
-    "title": "Market Analysis during the First Year of Korea Emission Trading Scheme",
-    "venue": "Energies"
-  },
-  {
-    "year": 2017,
-    "month": 8,
-    "kind": "journal",
-    "title": "Carbon price interaction between allocated permits",
-    "venue": "Operational Research"
-  },
-  {
-    "year": 2017,
-    "month": 7,
-    "kind": "journal",
-    "title": "The Impact of Greenhouse Gas Emissions on Corporate Social Responsibility in Korea",
-    "venue": "Sustainability"
+    "title": "Optimal Design of a Politically Feasible Environmental Regulation",
+    "apa": "Yu, J., & Ryu, S. (2018). Optimal design of a politically feasible environmental regulation. *Korean Economic Review*, *34*, 75–99."
   },
   {
     "year": 2017,
     "kind": "journal",
-    "title": "한국 온실가스 감축정책의 효과: 배출권거래제 전후 비교",
-    "title_en": "Effects of Korea's GHG Mitigation Policy: Before and After the ETS",
-    "venue": "환경정책"
+    "title": "Carbon price interaction between allocated permits and generated offsets",
+    "apa": "Yu, J., & Mallory, M. L. (2017). Carbon price interaction between allocated permits and generated offsets. *Operational Research*, 1–30."
   },
   {
     "year": 2017,
     "kind": "journal",
     "title": "Inverse price spread and illiquid trading in Korea-ETS",
-    "venue": "Carbon Management"
+    "apa": "Etienne, X. L., & Yu, J. (2017). Inverse price spread and illiquid trading in Korea-ETS. *Carbon Management*, *8*(3), 225–235."
+  },
+  {
+    "year": 2017,
+    "kind": "journal",
+    "title": "The Impact of Greenhouse Gas Emissions on Corporate Social Responsibility in Korea",
+    "apa": "Yu, J., & Lee, S. (2017). The impact of greenhouse gas emissions on corporate social responsibility in Korea. *Sustainability*, *9*(7), 1135."
+  },
+  {
+    "year": 2017,
+    "kind": "journal",
+    "title": "Market Analysis during the First Year of Korea Emission Trading Scheme",
+    "apa": "Lee, J., & Yu, J. (2017). Market analysis during the first year of Korea emission trading scheme. *Energies*, *10*(12), 1974."
+  },
+  {
+    "year": 2017,
+    "kind": "journal",
+    "title": "한국 온실가스 감축정책의 효과: 배출권거래제 전후 비교",
+    "apa": "유종민, 유재형, 김지태, & 이종은. (2017). 한국 온실가스 감축정책의 효과: 배출권거래제 전후 비교. *환경정책*, *25*(2), 231–247.",
+    "apa_en": "유종민, 유재형, 김지태, & 이종은. (2017). The effectiveness of GHG abatement policies in Korea: Examining changes since the launch of the ETS. *환경정책*, *25*(2), 231–247."
+  },
+  {
+    "year": 2016,
+    "kind": "journal",
+    "title": "Global Liquidity and Commodity Prices",
+    "apa": "Kang, H., Yu, B. K., & Yu, J. (2016). Global liquidity and commodity prices. *Review of International Economics*, *24*(1), 20–36."
+  },
+  {
+    "year": 2016,
+    "kind": "journal",
+    "title": "배출권 시장안정화 정책수립 방향 및 쟁점",
+    "apa": "김규림, 유종민, & 김지태. (2016). 배출권 시장안정화 정책수립 방향 및 쟁점. *환경정책*, *24*(2), 189–210.",
+    "apa_en": "김규림, 유종민, & 김지태. (2016). Challenges to stabilizing market prices in Korean emissions trading and policy directions. *환경정책*, *24*(2), 189–210."
+  },
+  {
+    "year": 2015,
+    "kind": "journal",
+    "title": "Dynamics of optimal carbon prices with inter-temporal regulation",
+    "apa": "Yu, J. (2015). Dynamics of optimal carbon prices with inter-temporal regulation. *International Journal of Climate Change Strategies and Management*, *8*(1)."
+  },
+  {
+    "year": 2015,
+    "kind": "journal",
+    "title": "An optimal hybrid emission control system in a multiple compliance period model",
+    "apa": "Yu, J., & Mallory, M. L. (2015). An optimal hybrid emission control system in a multiple compliance period model. *Resource and Energy Economics*, *39*, 16–28."
+  },
+  {
+    "year": 2015,
+    "kind": "journal",
+    "title": "글로벌 OTT의 국내시장 진출과 미디어 지형 변화 예측",
+    "apa": "김원식, & 유종민. (2015). 글로벌 OTT의 국내시장 진출과 미디어 지형변화 예측. *방송통신연구*, *91*(여름호).",
+    "apa_en": "김원식, & 유종민. (2015). Imminent launch of global over-the-top and change in media market. *방송통신연구*, *91*(Summer)."
+  },
+  {
+    "year": 2014,
+    "kind": "journal",
+    "title": "Exchange rate effect on carbon credit price via energy markets",
+    "apa": "Yu, J., & Mallory, M. L. (2014). Exchange rate effect on carbon credit price via energy markets. *Journal of International Money and Finance*, *47*, 145–161."
   },
   {
     "year": 2016,
     "month": 11,
     "kind": "conference",
     "title": "Market Linkage of an Emissions Trading Scheme with a Renewable Credits",
-    "venue": "2016 International Conference on Climate Finance and Industry"
+    "apa": "Market Linkage of an Emissions Trading Scheme with a Renewable Credits. *2016 International Conference on Climate Finance and Industry*, 2016.11."
   },
   {
     "year": 2016,
     "month": 10,
     "kind": "conference",
     "title": "Korean and EU carbon price modelling capability",
-    "venue": "Conference proceeding"
-  },
-  {
-    "year": 2016,
-    "month": 2,
-    "kind": "journal",
-    "title": "Global Liquidity and Commodity Prices",
-    "venue": "Review of International Economics"
-  },
-  {
-    "year": 2016,
-    "kind": "journal",
-    "title": "Dynamics of optimal carbon prices with inter-temporal regulation",
-    "venue": "International Journal of Climate Change Strategies and Management"
-  },
-  {
-    "year": 2016,
-    "kind": "journal",
-    "title": "배출권 시장안정화 정책수립 방향 및 쟁점",
-    "title_en": "Directions and Issues in Designing ETS Market Stabilization Policy",
-    "venue": "환경정책"
+    "apa": "Korean and EU carbon price modelling capability. *Conference proceeding*, 2016.10."
   },
   {
     "year": 2015,
     "month": 12,
     "kind": "conference",
     "title": "Linkage between Emission Allowances Market and the Offset Credit Market in Partial Equilibrium",
-    "venue": "The 2015 Joint Workshop of TAERE and KREA"
-  },
-  {
-    "year": 2015,
-    "month": 12,
-    "kind": "report",
-    "title": "배출권거래제도와 환경세의 조화방안",
-    "title_en": "Harmonizing the Emissions Trading System and Environmental Taxes",
-    "venue": "한국조세재정연구원 연구보고서"
+    "apa": "Linkage between Emission Allowances Market and the Offset Credit Market in Partial Equilibrium. *The 2015 Joint Workshop of TAERE and KREA*, 2015.12."
   },
   {
     "year": 2015,
     "month": 9,
     "kind": "conference",
     "title": "ETS 시장안정화 방안 연구",
-    "title_en": "Study on ETS Market Stabilization Measures",
-    "venue": "2015 기후변화법제포럼"
+    "apa": "ETS 시장안정화 방안 연구. *2015 기후변화법제포럼*, 2015.9."
   },
   {
     "year": 2015,
     "month": 6,
     "kind": "conference",
     "title": "The Most Politically Popular Environmental Regulation",
-    "venue": "2015 한국환경경제학회 하계정기학술대회 논문집"
+    "apa": "The Most Politically Popular Environmental Regulation. *2015 한국환경경제학회 하계정기학술대회*, 2015.6."
   },
   {
     "year": 2015,
     "month": 2,
     "kind": "conference",
     "title": "국내 배출권 시장안정화 정책 쟁점 및 수립 방향",
-    "title_en": "Issues and Directions of Domestic ETS Market Stabilization Policy",
-    "venue": "2016년 한국환경정책학회 춘계학술대회 요약집"
+    "apa": "국내 배출권 시장안정화 정책 쟁점 및 수립 방향. *한국환경정책학회 춘계학술대회*, 2015.2."
   },
   {
     "year": 2015,
     "month": 2,
     "kind": "conference",
     "title": "배출권거래제 과징금 부과체계가 저감 및 배출권 가격에 미치는 영향",
-    "title_en": "Effects of the ETS Penalty System on Abatement and Allowance Prices",
-    "venue": "2016년 한국환경정책학회 춘계학술대회 요약집"
+    "apa": "배출권거래제 과징금 부과체계가 저감 및 배출권 가격에 미치는 영향. *한국환경정책학회 춘계학술대회*, 2015.2."
   },
   {
     "year": 2015,
     "month": 2,
     "kind": "conference",
     "title": "ETS 및 RPS 시장연계 모델연구",
-    "title_en": "Model Study on Linking the ETS and RPS Markets",
-    "venue": "경제학공동학술대회 논문 자료집"
-  },
-  {
-    "year": 2015,
-    "month": 2,
-    "kind": "journal",
-    "title": "An optimal hybrid emission control system in a multiple compliance period model",
-    "venue": "Resource and Energy Economics"
-  },
-  {
-    "year": 2015,
-    "kind": "journal",
-    "title": "글로벌 OTT의 국내시장 진출과 미디어 지형 변화 예측",
-    "title_en": "Global OTT Entry into the Korean Market and Predicted Changes in the Media Landscape",
-    "venue": "방송통신연구"
-  },
-  {
-    "year": 2014,
-    "month": 10,
-    "kind": "journal",
-    "title": "Exchange rate effect on carbon credit price via energy markets",
-    "venue": "Journal of International Money and Finance"
+    "apa": "ETS 및 RPS 시장연계 모델연구. *경제학공동학술대회*, 2015.2."
   }
 ]
