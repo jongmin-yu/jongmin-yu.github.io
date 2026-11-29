@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh data/publications.json.
 
-data/publications_manual.json (copied from the Hongik faculty page) is the base
+data/publications_manual.json (the publication list of the CV) is the base
 list. Citation counts, URLs and metrics are added from:
   1. Google Scholar via the `scholarly` package (best effort; Google may block
      datacenter IPs such as GitHub runners).
@@ -24,7 +24,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PROFILE = ROOT / "data" / "profile.json"
-MANUAL = ROOT / "data" / "publications_manual.json"   # list copied from the faculty page
+MANUAL = ROOT / "data" / "publications_manual.json"   # publication list from the CV
 OUT = ROOT / "data" / "publications.json"
 
 FILL_DETAILS = False     # fetch authors per paper (many more requests, higher block risk)
@@ -32,7 +32,7 @@ SLEEP_SECONDS = 1.5      # pause between per-paper requests
 SCHOLAR_BUDGET = 600     # seconds; give up on Google Scholar after this and keep old data
 MATCH_THRESHOLD = 0.85   # fuzzy title similarity to treat two entries as the same paper
 APPEND_UNMATCHED = False # True: also list fetched papers that are not in the manual list
-BASE_SOURCE = "Hongik Univ. faculty page"
+BASE_SOURCE = "CV"
 
 
 def log(msg):
@@ -162,7 +162,7 @@ def similar(a, b):
 
 
 def merge(manual, fetched):
-    """Keep the manual list (from the faculty page) as the base.
+    """Keep the manual list (from the CV) as the base.
 
     Each manual entry is matched to a fetched entry by fuzzy title match; the
     fetched citation count / URL / authors are copied in. Fetched entries with
