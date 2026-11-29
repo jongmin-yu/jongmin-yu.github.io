@@ -1,4 +1,4 @@
-name: Update publications and CV
+name: Update publications, CV and press
 
 on:
   schedule:
@@ -9,6 +9,7 @@ on:
     paths:
       - "data/profile.json"
       - "data/publications_manual.json"
+      - "data/news_exclude.txt"
       - "scripts/**"
       - "cv/*.jpg"
       - ".github/workflows/update-publications.yml"
@@ -43,15 +44,18 @@ jobs:
       - name: Build CV PDFs
         run: python -u scripts/build_cv.py
 
+      - name: Fetch press mentions
+        run: python -u scripts/update_news.py
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/publications.json cv/
+          git add data/publications.json data/news.tsv cv/
           if git diff --cached --quiet; then
             echo "Nothing to commit"
           else
-            git commit -m "Update publications and CV"
+            git commit -m "Weekly update: publications, CV, press"
             git pull --rebase
             git push
           fi
