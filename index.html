@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Academic Homepage</title>
+  <title>Jongmin Yu</title>
   <meta name="description" content="Academic homepage">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -12,7 +12,8 @@
     <nav class="nav" aria-label="Sections">
       <a href="#about" data-i18n="about"></a>
       <a href="#publications" data-i18n="pubs"></a>
-      <a href="#cv" data-i18n="cv"></a>
+      <a href="#education" data-i18n="education"></a>
+      <a href="#career" data-i18n="career"></a>
       <a href="#contact" data-i18n="contact"></a>
       <span class="spacer"></span>
       <div class="lang" role="group" aria-label="Language">
@@ -31,14 +32,15 @@
       <ul class="links" id="links"></ul>
     </section>
 
-    <section id="interests">
-      <h2 data-i18n="interests"></h2>
-      <ul class="chips" id="interest-list"></ul>
+    <section id="themes">
+      <h2 data-i18n="themes"></h2>
+      <ul class="bullets" id="theme-list"></ul>
     </section>
 
     <section id="publications">
       <h2 data-i18n="pubs"></h2>
       <div class="metrics" id="metrics"></div>
+      <h3 data-i18n="journals"></h3>
       <div class="toolbar">
         <span class="meta" id="pub-meta"></span>
         <label class="sort">
@@ -51,16 +53,43 @@
       </div>
       <ol class="pubs" id="pub-list"></ol>
       <button type="button" class="more" id="more" hidden></button>
+      <div id="conf-block">
+        <h3 data-i18n="conferences"></h3>
+        <ol class="pubs" id="conf-list"></ol>
+      </div>
+      <div id="proj-block">
+        <h3 data-i18n="projects"></h3>
+        <div id="proj-list"></div>
+      </div>
     </section>
 
-    <section id="cv">
-      <h2 data-i18n="cv"></h2>
-      <div id="cv-body"></div>
+    <section id="education">
+      <h2 data-i18n="education"></h2>
+      <div id="edu-list"></div>
+    </section>
+
+    <section id="career">
+      <h2 data-i18n="career"></h2>
+      <h3 data-i18n="employment"></h3>
+      <div id="emp-list"></div>
+      <h3 data-i18n="activities"></h3>
+      <div id="act-list"></div>
+      <h3 data-i18n="awards"></h3>
+      <ul class="bullets" id="award-list"></ul>
     </section>
 
     <section id="contact">
       <h2 data-i18n="contact"></h2>
       <p id="contact-body"></p>
+    </section>
+
+    <section id="cv-download">
+      <h2 data-i18n="cvTitle"></h2>
+      <p class="meta" data-i18n="cvNote"></p>
+      <div class="cv-buttons">
+        <a class="cv-btn" href="cv/CV_Jongmin_Yu_KO.pdf" download data-i18n="cvKo"></a>
+        <a class="cv-btn" href="cv/CV_Jongmin_Yu_EN.pdf" download data-i18n="cvEn"></a>
+      </div>
     </section>
   </main>
 
