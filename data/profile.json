@@ -11,19 +11,19 @@
     "ko": "홍익대학교 경제학부",
     "en": "Department of Economics, Hongik University"
   },
+  "headline": {
+    "ko": [
+      "現 홍익대학교 경제학부 부교수",
+      "미국 Portland State University 겸임교수"
+    ],
+    "en": [
+      "Associate Professor, Department of Economics, Hongik University",
+      "Adjunct Professor, Department of Economics, Portland State University"
+    ]
+  },
   "bio": {
     "ko": "응용미시경제학과 환경·에너지 경제학을 연구합니다.\n미국 포틀랜드주립대학교 경제학과 겸임교수를 겸하고 있습니다.",
     "en": "Research in applied microeconomics and environmental and energy economics.\nAdjunct Professor, Department of Economics, Portland State University (USA)."
-  },
-  "interests": {
-    "ko": [
-      "응용미시경제학",
-      "환경 및 에너지 경제학"
-    ],
-    "en": [
-      "Applied Microeconomics",
-      "Environmental and Energy Economics"
-    ]
   },
   "links": [
     {
@@ -41,371 +41,490 @@
       "url": "https://economics.hongik.ac.kr/economics/0201.do?mode=view&deptCd=AAP110&S1=2014&S2=10127"
     }
   ],
+  "homepage": "https://jongmin-yu.github.io",
   "email": "yucono@hongik.ac.kr",
-  "address": {
-    "ko": "홍익대학교 경제학부 · 인문사회관(C동) 3층 323호 · 02-320-1750",
-    "en": "Department of Economics, Hongik University · Humanities & Social Sciences Bldg. (C), Rm 323 · +82-2-320-1750"
+  "phone": {
+    "ko": "02-320-1750",
+    "en": "+82-2-320-1750"
   },
-  "education": [
-    {
-      "when": "",
-      "text": {
-        "ko": "응용경제학 박사, Univ. of Illinois, Urbana-Champaign",
-        "en": "Ph.D. in Applied Economics, University of Illinois at Urbana-Champaign"
+  "address": {
+    "ko": "홍익대학교 경제학부 · 인문사회관(C동) 3층 323호",
+    "en": "Department of Economics, Hongik University · Humanities & Social Sciences Bldg. (C), Rm 323"
+  },
+  "themes": {
+    "ko": [
+      "미시응용경제학 전반",
+      "환경 (배출권 거래제, 환경보험 등 기타 녹색금융 관련 이슈, 토지 및 도시환경)",
+      "에너지 (신재생에너지 공급의무화 제도(Renewable Portfolio Standard), 신재생에너지 연료 혼합의무화 제도(Renewable Fuel Standard)), 에너지파생상품",
+      "기타 일반상품시장 (비트코인, 골드 등)"
+    ],
+    "en": [
+      "Applied microeconomics in general",
+      "Environment (emissions trading, environmental insurance and other green-finance issues, land and urban environment)",
+      "Energy (Renewable Portfolio Standard, Renewable Fuel Standard), energy derivatives",
+      "Other commodity markets (Bitcoin, gold, etc.)"
+    ]
+  },
+  "education": {
+    "ko": [
+      {
+        "text": "University of Illinois at Urbana-Champaign",
+        "sub": [
+          "응용경제학 박사 (주제: 탄소 배출권 거래시장에 대한 논문 3편), 2013",
+          "경제학 석사, 2009"
+        ]
+      },
+      {
+        "text": "서울대학교",
+        "sub": [
+          "경제학 학사, 2003"
+        ]
       }
-    }
-  ],
-  "positions": [
-    {
-      "when": "2024.10 –",
-      "text": {
-        "ko": "중소벤처기업부 탄소중립 자문위원",
-        "en": "Advisory Member for Carbon Neutrality, Ministry of SMEs and Startups"
+    ],
+    "en": [
+      {
+        "text": "University of Illinois at Urbana-Champaign, U.S.",
+        "sub": [
+          "Ph.D. in Agricultural and Applied Economics, 6/2013",
+          "M.A. in Economics, 12/2009"
+        ]
+      },
+      {
+        "text": "Seoul National University, Korea",
+        "sub": [
+          "B.A. in Economics (Honors), 2/2003"
+        ]
       }
-    },
-    {
-      "when": "2023.11 –",
-      "text": {
-        "ko": "미국 포틀랜드주립대학교 경제학과 겸임교수",
-        "en": "Adjunct Professor, Department of Economics, Portland State University (USA)"
+    ]
+  },
+  "employment": {
+    "ko": [
+      {
+        "text": "겸임교수, Portland State University, Dept. of Economics (2023 ~ )"
+      },
+      {
+        "text": "부교수, 홍익대학교 경제학부 (2014 ~ )",
+        "sub": [
+          "강의: 미시경제학(영어강의), 자원및환경제학, 부동산경제학, 게임이론"
+        ]
+      },
+      {
+        "text": "연구위원, 한국자본시장연구원 (2013 ~ 2014)"
+      },
+      {
+        "text": "조사역(5급), 한국은행, 기획국 및 조사국, 2003 ~ 2013"
       }
-    },
-    {
-      "when": "2023.06 – 2023.12",
-      "text": {
-        "ko": "수출입은행 외부사업 자문위원",
-        "en": "External Project Advisor, Export-Import Bank of Korea"
+    ],
+    "en": [
+      {
+        "text": "Adjunct Professor (since 2023), Dept. of Economics, Portland State University, U.S."
+      },
+      {
+        "text": "Associate Professor (since 9/2014), Dept. of Economics at Hongik University, Korea",
+        "sub": [
+          "Class (Microeconomics, Game Theory, Environmental Economics, Linear Algebra)"
+        ]
+      },
+      {
+        "text": "Research Fellow (6/2013~8/2014), Korea Capital Market Institute, Korea",
+        "sub": [
+          "Emission trading scheme (Carbon central banking, Convergence of emission markets)",
+          "Analysis on Commodity Markets (Crude Oil Derivatives Markets)"
+        ]
+      },
+      {
+        "text": "Teaching Associate, University of Illinois at Urbana-Champaign",
+        "sub": [
+          "Investment (Spring 2012)",
+          "Environmental Economics, Commodity Price Analysis (Spring 2010 ~ Fall 2011)"
+        ]
+      },
+      {
+        "text": "Economist, The Bank of Korea, Research Dept., 2/2003 ~ 8/2008",
+        "sub": [
+          "Risk management modeling of financial industries, Central bank budgeting system"
+        ]
       }
-    },
-    {
-      "when": "2021.10 – 2022.03",
-      "text": {
-        "ko": "한국에너지공단 RPS 위원회",
-        "en": "RPS Committee, Korea Energy Agency"
+    ]
+  },
+  "activities": {
+    "ko": [
+      {
+        "text": "중소벤처기업부 탄소중립 자문위원 (2024.10 ~ )"
+      },
+      {
+        "text": "환경부 배출권 할당심의위원회 위원 (2016.2.23 ~ 2020.2.22, 2024~)"
+      },
+      {
+        "text": "Asian Development Bank Consultant (2023)"
+      },
+      {
+        "text": "한국수출입은행 외부사업 자문위원 (2023.6 ~ )"
+      },
+      {
+        "text": "SK탄소감축 인증센터 인증위원 (2021.6 ~ 2023.5)"
+      },
+      {
+        "text": "전력거래소 신재생시장위원회 (2021 ~ )"
+      },
+      {
+        "text": "전력거래소 기후신재생비용실무협의회 (2020 ~ )"
+      },
+      {
+        "text": "한국거래소 배출권시장 발전위원회 위원 (2019.8.1 ~ 2021.7.31)"
+      },
+      {
+        "text": "에너지공단 RPS 위원회 (2020 ~ )"
+      },
+      {
+        "text": "한국기업지배구조원 위원 (2022.11.15 ~ 2024.11.14)"
+      },
+      {
+        "text": "한국ESG기준원 자문위원단 자문위원 (2022.11.15 ~ 2024.11.14)"
+      },
+      {
+        "text": "한국ESG기준원 성과평가 소위원회 위원 (2022.11.15 ~ 2024.11.14)"
+      },
+      {
+        "text": "국무총리실 녹색성장위원 (2020 ~ 2021)"
+      },
+      {
+        "text": "기획재정부 뉴딜실무지원단 자문위원 (2020.9.8 ~ 2021.9.7)"
+      },
+      {
+        "text": "전력거래소 신재생에너지의무화제도 상한가 심의 위원회 (2017.3.23 ~ 2020)"
+      },
+      {
+        "text": "환경부 중앙정책심의위원 (2018 ~ 2019)"
+      },
+      {
+        "text": "산업통상자원부 배출권 할당심의위원회 위원 (2016.7.28 ~ 2018.7.27)"
+      },
+      {
+        "text": "온실가스 배출권할당 공동작업반 (2014 ~ 2016)"
+      },
+      {
+        "text": "한국서부발전 기후변화대응위원회 (2016.8 ~ )"
+      },
+      {
+        "text": "파주시 분양가상한제 심의위원 (2017.10.12~ 2019.10.11)"
+      },
+      {
+        "text": "기획재정부 부담금운영평가단 위원 (2017.4.20~2017.8.19)"
+      },
+      {
+        "text": "환경부 2050 저탄소 사회비전포럼 위원 (2019.3.29 ~ )"
+      },
+      {
+        "text": "한국환경경제학회 이사 (2015.10 ~ )"
       }
-    },
-    {
-      "when": "2021.06 – 2023.05",
-      "text": {
-        "ko": "SK 탄소감축 인증센터 인증위원",
-        "en": "Certification Committee Member, SK Carbon Reduction Certification Center"
+    ],
+    "en": [
+      {
+        "text": "Advisory Member for Carbon Neutrality, Ministry of SMEs and Startups (10/2024 ~ )"
+      },
+      {
+        "text": "Member, Emission Allowance Allocation Committee, Ministry of Environment (2/2016 ~ 2/2020, 2024 ~ )"
+      },
+      {
+        "text": "Consultant, Asian Development Bank (2023)"
+      },
+      {
+        "text": "External Project Advisor, Export-Import Bank of Korea (6/2023 ~ )"
+      },
+      {
+        "text": "Certification Committee Member, SK Carbon Reduction Certification Center (6/2021 ~ 5/2023)"
+      },
+      {
+        "text": "Renewable Energy Market Committee, Korea Power Exchange (2021 ~ )"
+      },
+      {
+        "text": "Climate and Renewable Cost Working Council, Korea Power Exchange (2020 ~ )"
+      },
+      {
+        "text": "Member, Emissions Trading Market Development Committee, Korea Exchange (8/2019 ~ 7/2021)"
+      },
+      {
+        "text": "RPS Committee, Korea Energy Agency (2020 ~ )"
+      },
+      {
+        "text": "Committee Member, Korea Institute of Corporate Governance (11/2022 ~ 11/2024)"
+      },
+      {
+        "text": "Advisory Panel Member, Korea Institute of Corporate Governance and Sustainability (11/2022 ~ 11/2024)"
+      },
+      {
+        "text": "Member, Performance Evaluation Subcommittee, Korea Institute of Corporate Governance and Sustainability (11/2022 ~ 11/2024)"
+      },
+      {
+        "text": "Member, Committee on Green Growth, Prime Minister's Office (2020 ~ 2021)"
+      },
+      {
+        "text": "Advisor, New Deal Working Support Group, Ministry of Economy and Finance (9/2020 ~ 9/2021)"
+      },
+      {
+        "text": "RPS Price Cap Review Committee, Korea Power Exchange (3/2017 ~ 2020)"
+      },
+      {
+        "text": "Member, Central Policy Deliberation Committee, Ministry of Environment (2018 ~ 2019)"
+      },
+      {
+        "text": "Member, Emission Allowance Allocation Committee, Ministry of Trade, Industry and Energy (7/2016 ~ 7/2018)"
+      },
+      {
+        "text": "Joint Working Group on GHG Emission Allowance Allocation (2014 ~ 2016)"
+      },
+      {
+        "text": "Climate Change Response Committee, Korea Western Power (8/2016 ~ )"
+      },
+      {
+        "text": "Member, Housing Price Cap Deliberation Committee, Paju City (10/2017 ~ 10/2019)"
+      },
+      {
+        "text": "Member, Charges Operation Evaluation Panel, Ministry of Economy and Finance (4/2017 ~ 8/2017)"
+      },
+      {
+        "text": "Member, 2050 Low-Carbon Society Vision Forum, Ministry of Environment (3/2019 ~ )"
+      },
+      {
+        "text": "Board member of directors in Korean Environmental / Resource Economics Association (2015 ~ )"
+      },
+      {
+        "text": "International Association for Energy Economics (2012 ~ )"
+      },
+      {
+        "text": "Association of Environmental and Resource Economists (2012 ~ 2014)"
       }
-    },
-    {
-      "when": "2021.01 –",
-      "text": {
-        "ko": "전력거래소 신재생시장위원회",
-        "en": "Renewable Energy Market Committee, Korea Power Exchange"
+    ]
+  },
+  "projects": {
+    "ko": [
+      {
+        "text": "“Implementation Strategy for Green Investment for the Indonesian Government,” Ministry of Economy and Finance (2025.11)"
+      },
+      {
+        "text": "“배출권거래제의 실효성 및 수용성 제고를 위한 법령 고도화 방안 연구,” 한국법제연구원 (2025.11)"
+      },
+      {
+        "text": "“배출권거래 시장 고도화 방안 포럼,” 환경부 (2025)"
+      },
+      {
+        "text": "“온실가스 배출권거래제 할당 방식별 영향 평가,” 산업통상자원부 (2024)"
+      },
+      {
+        "text": "“한국 탄소크레딧 시장 관리 가이드라인관련 연구,” 기획재정부 (2024)"
+      },
+      {
+        "text": "“에너지 전환 부문에서의 리스크 관리 체계,” 한국개발연구원, (2024~2025)"
+      },
+      {
+        "text": "“국내외 배출권거래제 운영 현황 분석,” 대한상공회의소 (2023)"
+      },
+      {
+        "text": "“ESG 리뷰,” 한국ESG기준원 (2022.12)"
+      },
+      {
+        "text": "“탄소세 부과대상 및 최적세율에 대한 정책연구: 배출권 시장과의 형평성 중심으로,” 한국조세재정연구원, (2021.3)"
+      },
+      {
+        "text": "“탄소금융포럼 운영,” 환경부, (2021)"
+      },
+      {
+        "text": "“배출권거래제 등 온실가스 저감 세부정책이 시장에 미치는 영향 및 관련 제도 (탄소세, RPS 등)와의 연관관계 분석,” 한국연구재단, (2021 ~ 2031)"
+      },
+      {
+        "text": "“한국 탄소시장의 정책효과 예측 모형 개발,” 한국연구재단, (2019)"
+      },
+      {
+        "text": "“신재생에너지의무화제도 개선 방안,” 전력거래소, (2018)"
+      },
+      {
+        "text": "“수산분야 FTA 효과 분석,” 해양수산부, (2017.9)"
+      },
+      {
+        "text": "“2017년도 부담금운용평가,” 기획재정부, (2017.9)"
+      },
+      {
+        "text": "“온실가스 감축요소 분석방법 마련” 한국환경공단, (2016.12)"
+      },
+      {
+        "text": "“Post-기후변화협약에 대비한 바람직한 에너지 관련 정책 이슈 분석,” 법제연구원, (2016.9)"
+      },
+      {
+        "text": "“배출권거래제의 도입에 따른 기업가치 변화분석,” 에너지경제연구원, (2016.8)"
+      },
+      {
+        "text": "“온실가스 감축정책이 국내 산업에 미치는 영향 분석,” 환경부 온실가스정보센터, (2016.2)"
+      },
+      {
+        "text": "“Post-2020 기후변화체제 대응전략 및 국내 정책방향 연구,” 기획재정부, (2016.2)"
+      },
+      {
+        "text": "“배출권거래제도와 환경세의 조화방안,” 한국조세재정연구원, (2015.11)"
+      },
+      {
+        "text": "“배출권거래제 시장안정화조치 가이드라인 마련 연구,” 환경부, (2015.6)"
+      },
+      {
+        "text": "“온실가스 배출권시장 및 신재생에너지 시장 연계에 관한 연구,” 전력거래소, (2015.12)"
+      },
+      {
+        "text": "“거래정보저장소 도입 방안에 대한 연구,” 금융위원회, (2014.11)"
+      },
+      {
+        "text": "“온실가스 배출권의 거래, 감독 및 중개회사에 관한 고시 제정,” 환경부, (2014.8)"
+      },
+      {
+        "text": "“배출권의 시장 안정화 정책의 분석 – 중앙은행 모델을 중심으로,” 자본시장연구원, (2014.7)"
+      },
+      {
+        "text": "“오일허브 추진전략,” 산업통상자원부, (2014.4)"
+      },
+      {
+        "text": "“금융지주회사의 도입효과 분석과 발전방향,” 한국은행 조사통계월보, (2008)"
+      },
+      {
+        "text": "“금융증권화의 리스크와 대응방향,” 한은조사연구, (2008)"
+      },
+      {
+        "text": "“국내은행의 해외진출 활성화 방안” 한은조사연구, (2007)"
       }
-    },
-    {
-      "when": "2020.11 – 2024.11",
-      "text": {
-        "ko": "한국ESG기준원(구 한국기업지배구조원) 자문 및 평가위원",
-        "en": "Advisory and Evaluation Committee Member, Korea Institute of Corporate Governance and Sustainability (KCGS)"
+    ],
+    "en": [
+      {
+        "text": "“Implementation Strategy for Green Investment for the Indonesian Government,” Ministry of Economy and Finance (2025.11)"
+      },
+      {
+        "text": "“Advancing Legislation to Improve the Effectiveness and Acceptability of the ETS,” Korea Legislation Research Institute (2025.11)"
+      },
+      {
+        "text": "“Forum on Advancing the Emissions Trading Market,” Ministry of Environment (2025)"
+      },
+      {
+        "text": "“Impact Assessment of GHG ETS Allocation Methods,” Ministry of Trade, Industry and Energy (2024)"
+      },
+      {
+        "text": "“Management Guidelines for the Korean Carbon Credit Market,” Ministry of Economy and Finance (2024)"
+      },
+      {
+        "text": "“Risk Management Frameworks in the Energy Transition,” Korea Development Institute (2024~2025)"
+      },
+      {
+        "text": "“Analysis of Domestic and International ETS Operations,” Korea Chamber of Commerce and Industry (2023)"
+      },
+      {
+        "text": "“ESG Review,” Korea Institute of Corporate Governance and Sustainability (2022.12)"
+      },
+      {
+        "text": "“Taxable Base and Optimal Rate of a Carbon Tax: Equity with the Emissions Market,” Korea Institute of Public Finance (2021.3)"
+      },
+      {
+        "text": "“Operation of the Carbon Finance Forum,” Ministry of Environment (2021)"
+      },
+      {
+        "text": "“Market Impacts of GHG Reduction Policies such as the ETS and Their Links to Related Instruments (Carbon Tax, RPS, etc.),” National Research Foundation of Korea (2021 ~ 2031)"
+      },
+      {
+        "text": "“Model for Forecasting Policy Effects in the Korean Carbon Market,” National Research Foundation of Korea (2019)"
+      },
+      {
+        "text": "“Improving the Renewable Portfolio Standard,” Korea Power Exchange (2018)"
+      },
+      {
+        "text": "“Effects of FTAs on the Fisheries Sector,” Ministry of Oceans and Fisheries (2017.9)"
+      },
+      {
+        "text": "“2017 Evaluation of Charge Management,” Ministry of Economy and Finance (2017.9)"
+      },
+      {
+        "text": "“Analytical Methods for GHG Abatement Factors,” Korea Environment Corporation (2016.12)"
+      },
+      {
+        "text": "“Desirable energy policies in preparation for the post-climate change convention,” Korea Legislation Research Institute, (2016.9)"
+      },
+      {
+        "text": "“Changes in corporate value following introduction of ETS,” Korea Energy Economics Institute, (2016.8)"
+      },
+      {
+        "text": "“Impact of GHG Reduction Policy on Domestic Industry,” GHG Information Center, (2016.2)"
+      },
+      {
+        "text": "“Post-2020 Climate Change Response Strategy and Domestic Policy Direction Study,” Ministry of Strategy and Finance, (2016.2)"
+      },
+      {
+        "text": "“Harmonization of emission trading system and environmental tax in Korea,” Korea Institute of Public Finance, (2015.11)"
+      },
+      {
+        "text": "“Guideline for Stabilization of Korea ETS Market,” Ministry of Environment, (2015.6)"
+      },
+      {
+        "text": "“Linkage of GHG Emissions Market and Renewable Energy Market,” Korea Power Exchange, (2015.12)"
+      },
+      {
+        "text": "“Study on Introduction of Transaction Information Store,” Financial Services Commission, (2014.11)"
+      },
+      {
+        "text": "“Designing Emission Trading Scheme in Korea: Registry, Regulation on Intermediaries and Markets, Auction procedure,” Ministry of Environment (2014)"
+      },
+      {
+        "text": "“Carbon Central Banking scheme in Emission Trading Scheme,” Korea Capital Market Institute (2014.7)"
+      },
+      {
+        "text": "“Oil-Hub Strategy in Korea,” Ministry of Trade, Industry and Energy (2014.4)"
+      },
+      {
+        "text": "“Effect from Introduction of Bank Holding Company,” Bank of Korea (2008)"
+      },
+      {
+        "text": "“Note on Securitization,” Bank of Korea (2008)"
+      },
+      {
+        "text": "“Internationalization of Bank Industry in Korea,” Bank of Korea (2007)"
+      },
+      {
+        "text": "“Setting up a Crude Oil Derivatives Markets in Korea,” KCMI working paper (2013)"
+      },
+      {
+        "text": "“Enhancement of Competitiveness of Life Insurance Industry,” Bank of Korea (2007)"
       }
-    },
-    {
-      "when": "2020.10 –",
-      "text": {
-        "ko": "전력거래소 기후신재생비용실무협의회",
-        "en": "Climate and Renewable Cost Working Council, Korea Power Exchange"
+    ]
+  },
+  "awards": {
+    "ko": [
+      {
+        "text": "장관표창, 환경부, 2015 / 2021"
+      },
+      {
+        "text": "부총리표창, 기획재정부, 2021"
+      },
+      {
+        "text": "The 3rd place award winner of Ph.D. Student Paper Competition, Illinois Economics Association, 2012"
+      },
+      {
+        "text": "(Outstanding Ranking) List of Teachers Ranked as Excellent, Environmental Economics, 2012"
+      },
+      {
+        "text": "총재표창, 한국은행, 2007"
       }
-    },
-    {
-      "when": "2020.09 – 2021.09",
-      "text": {
-        "ko": "기획재정부 뉴딜실무지원단 자문",
-        "en": "Advisor, New Deal Working Support Group, Ministry of Economy and Finance"
+    ],
+    "en": [
+      {
+        "text": "Minister's Commendation, Ministry of Environment, Korea 2015 / 2021"
+      },
+      {
+        "text": "Vice Prime Minister's Commendation, Ministry of Strategy and Finance, Korea 2021"
+      },
+      {
+        "text": "The 3rd place award winner of Ph.D. Student Paper Competition, Illinois Economics Association, U.S. 2012"
+      },
+      {
+        "text": "(Outstanding Ranking) List of Teachers Ranked as Excellent, Environmental Economics, 2012, University of Illinois at Urbana-Champaign, U.S."
+      },
+      {
+        "text": "Governor's Commendation, The Bank of Korea, 2007"
       }
-    },
-    {
-      "when": "2020.07 – 2021.07",
-      "text": {
-        "ko": "국무총리실 녹색성장위원회 위원",
-        "en": "Member, Presidential Committee on Green Growth (Prime Minister's Office)"
-      }
-    },
-    {
-      "when": "2019.08 – 2021.07",
-      "text": {
-        "ko": "한국거래소 배출권시장 발전위원회 위원",
-        "en": "Member, Emissions Trading Market Development Committee, Korea Exchange"
-      }
-    },
-    {
-      "when": "2019.03 –",
-      "text": {
-        "ko": "환경부 2050 저탄소 사회비전포럼 위원",
-        "en": "Member, 2050 Low-Carbon Society Vision Forum, Ministry of Environment"
-      }
-    },
-    {
-      "when": "2018.01 – 2019.04",
-      "text": {
-        "ko": "환경부 중앙정책심의위원",
-        "en": "Member, Central Policy Deliberation Committee, Ministry of Environment"
-      }
-    },
-    {
-      "when": "2017.10 – 2019.10",
-      "text": {
-        "ko": "파주시 분양가상한제 심의위원",
-        "en": "Member, Housing Price Cap Deliberation Committee, Paju City"
-      }
-    },
-    {
-      "when": "2017.04 – 2017.08",
-      "text": {
-        "ko": "기획재정부 부담금운영평가단 위원",
-        "en": "Member, Charges Operation Evaluation Panel, Ministry of Economy and Finance"
-      }
-    },
-    {
-      "when": "2017.03 – 2020.02",
-      "text": {
-        "ko": "전력거래소 신재생에너지의무화제도 상한가 심의 위원회",
-        "en": "RPS Price Cap Review Committee, Korea Power Exchange"
-      }
-    },
-    {
-      "when": "2016.08 –",
-      "text": {
-        "ko": "한국서부발전 기후변화대응위원회",
-        "en": "Climate Change Response Committee, Korea Western Power"
-      }
-    },
-    {
-      "when": "2016.07 – 2018.07",
-      "text": {
-        "ko": "산업통상자원부 배출권 할당심의위원회 위원",
-        "en": "Member, Emission Allowance Allocation Committee, Ministry of Trade, Industry and Energy"
-      }
-    },
-    {
-      "when": "2016.02 –",
-      "text": {
-        "ko": "환경부 배출권 할당심의위원회 위원",
-        "en": "Member, Emission Allowance Allocation Committee, Ministry of Environment"
-      }
-    },
-    {
-      "when": "2015.10 –",
-      "text": {
-        "ko": "한국환경경제학회 이사",
-        "en": "Director, Korean Environmental Economics Association"
-      }
-    },
-    {
-      "when": "2014.10 – 2016.10",
-      "text": {
-        "ko": "온실가스 배출권 할당 공동작업반",
-        "en": "Joint Working Group on GHG Emission Allowance Allocation"
-      }
-    },
-    {
-      "when": "2013.06 – 2014.08",
-      "text": {
-        "ko": "한국자본시장연구원(파생금융상품실) 연구위원",
-        "en": "Research Fellow (Derivatives Team), Korea Capital Market Institute"
-      }
-    },
-    {
-      "when": "2003.03 – 2013.06",
-      "text": {
-        "ko": "한국은행 조사국(금융산업팀), 기획국(예산팀), 경제통계국(국민소득팀)",
-        "en": "Bank of Korea: Research Dept. (Financial Industry Team), Planning Dept. (Budget Team), Economic Statistics Dept. (National Accounts Team)"
-      }
-    }
-  ],
-  "reports": [
-    {
-      "when": "2025.11",
-      "text": {
-        "ko": "Implementation Strategy for Green Investment for the Indonesian Government — Ministry of Economy and Finance",
-        "en": "Implementation Strategy for Green Investment for the Indonesian Government — Ministry of Economy and Finance"
-      }
-    },
-    {
-      "when": "2025.11",
-      "text": {
-        "ko": "배출권거래제의 실효성 및 수용성 제고를 위한 법령 고도화 방안 연구 — 한국법제연구원",
-        "en": "Study on Advancing Legislation to Improve the Effectiveness and Acceptability of the ETS — Korea Legislation Research Institute"
-      }
-    },
-    {
-      "when": "2022.12",
-      "text": {
-        "ko": "ESG 리뷰 — 한국ESG기준원",
-        "en": "ESG Review — Korea Institute of Corporate Governance and Sustainability (KCGS)"
-      }
-    },
-    {
-      "when": "2021.10",
-      "text": {
-        "ko": "탄소세 부과대상 및 최적세율에 대한 정책연구 — 한국조세재정연구원",
-        "en": "Policy Study on the Taxable Base and Optimal Rate of a Carbon Tax — Korea Institute of Public Finance"
-      }
-    },
-    {
-      "when": "2016.10",
-      "text": {
-        "ko": "Post-기후변화협정에 대비한 바람직한 에너지 관련 정책 이슈 분석 — 한국법제연구원",
-        "en": "Analysis of Desirable Energy Policy Issues in Preparation for the Post-Climate Agreement — Korea Legislation Research Institute"
-      }
-    },
-    {
-      "when": "2015.12",
-      "text": {
-        "ko": "배출권거래제도와 환경세의 조화방안 — 한국조세재정연구원",
-        "en": "Harmonizing the Emissions Trading System and Environmental Taxes — Korea Institute of Public Finance"
-      }
-    },
-    {
-      "when": "2014.07",
-      "text": {
-        "ko": "배출권 시장 안정화 정책의 분석 — 자본시장연구원",
-        "en": "Analysis of Emissions Market Stabilization Policies — Korea Capital Market Institute"
-      }
-    }
-  ],
-  "grants": [
-    {
-      "when": "2026.07.01 – 2027.06.30",
-      "text": {
-        "ko": "[2단계 1연차] 배출권거래제 등 온실가스 저감 세부정책이 시장에 미치는 영향 및 관련 제도(탄소세, RPS 등)와의 연관 관계 분석 — 한국연구재단",
-        "en": "[Phase 2, Year 1] Impact of Detailed GHG Reduction Policies such as the ETS on the Market and Their Relationship with Related Instruments (Carbon Tax, RPS, etc.) — National Research Foundation of Korea"
-      }
-    },
-    {
-      "when": "2025.07.01 – 2026.06.30",
-      "text": {
-        "ko": "배출권거래제 등 온실가스 저감 세부정책이 시장에 미치는 영향 및 관련 제도(탄소세, RPS 등)와의 연관 관계 분석 — 한국연구재단",
-        "en": "Impact of Detailed GHG Reduction Policies such as the ETS on the Market and Their Relationship with Related Instruments (Carbon Tax, RPS, etc.) — National Research Foundation of Korea"
-      }
-    },
-    {
-      "when": "2025.05.07 – 2026.07.01",
-      "text": {
-        "ko": "배출권거래 시장 고도화 방안 포럼 — 환경부",
-        "en": "Forum on Advancing the Emissions Trading Market — Ministry of Environment"
-      }
-    },
-    {
-      "when": "2024.12.17 – 2025.06.30",
-      "text": {
-        "ko": "온실가스 배출권거래제 할당 방식별 영향 평가 — 산업통상부",
-        "en": "Impact Assessment of GHG ETS Allocation Methods — Ministry of Trade and Industry"
-      }
-    },
-    {
-      "when": "2024.10.31 – 2024.12.30",
-      "text": {
-        "ko": "한국 탄소크레딧 시장 관리 가이드라인관련 연구 — 기획재정부",
-        "en": "Study on Management Guidelines for the Korean Carbon Credit Market — Ministry of Economy and Finance"
-      }
-    },
-    {
-      "when": "2024.09.24 – 2025.07.23",
-      "text": {
-        "ko": "에너지 전환 부문에서의 리스크 관리 체계 강화 — 한국개발연구원",
-        "en": "Strengthening Risk Management Frameworks in the Energy Transition — Korea Development Institute"
-      }
-    },
-    {
-      "when": "2024.07.01 – 2025.06.30",
-      "text": {
-        "ko": "배출권거래제 등 온실가스 저감 세부정책이 시장에 미치는 영향 및 관련 제도(탄소세, RPS 등)와의 연관 관계 분석 — 한국연구재단",
-        "en": "Impact of Detailed GHG Reduction Policies such as the ETS on the Market and Their Relationship with Related Instruments (Carbon Tax, RPS, etc.) — National Research Foundation of Korea"
-      }
-    },
-    {
-      "when": "2023.09.27 – 2023.11.30",
-      "text": {
-        "ko": "국내외 배출권거래제 운영 현황 분석 — 대한상공회의소",
-        "en": "Analysis of Domestic and International ETS Operations — Korea Chamber of Commerce and Industry"
-      }
-    },
-    {
-      "when": "2023.07.01 – 2024.06.30",
-      "text": {
-        "ko": "배출권거래제 등 온실가스 저감 세부정책이 시장에 미치는 영향 및 관련 제도(탄소세, RPS 등)와의 연관 관계 분석 — 한국연구재단",
-        "en": "Impact of Detailed GHG Reduction Policies such as the ETS on the Market and Their Relationship with Related Instruments (Carbon Tax, RPS, etc.) — National Research Foundation of Korea"
-      }
-    },
-    {
-      "when": "2022.07.01 – 2023.06.30",
-      "text": {
-        "ko": "배출권거래제 등 온실가스 저감 세부정책이 시장에 미치는 영향 및 관련 제도(탄소세, RPS 등)와의 연관 관계 분석 — 한국연구재단",
-        "en": "Impact of Detailed GHG Reduction Policies such as the ETS on the Market and Their Relationship with Related Instruments (Carbon Tax, RPS, etc.) — National Research Foundation of Korea"
-      }
-    },
-    {
-      "when": "2021.07.01 – 2022.06.30",
-      "text": {
-        "ko": "배출권거래제 등 온실가스 저감 세부정책이 시장에 미치는 영향 및 관련 제도(탄소세, RPS 등)와의 연관 관계 분석 — 한국연구재단",
-        "en": "Impact of Detailed GHG Reduction Policies such as the ETS on the Market and Their Relationship with Related Instruments (Carbon Tax, RPS, etc.) — National Research Foundation of Korea"
-      }
-    },
-    {
-      "when": "2021.03.26 – 2021.12.31",
-      "text": {
-        "ko": "탄소금융포럼 운영 — 환경부",
-        "en": "Operation of the Carbon Finance Forum — Ministry of Environment"
-      }
-    },
-    {
-      "when": "2021.02.03 – 2021.07.02",
-      "text": {
-        "ko": "탄소세의 배출권거래제 조화방안 — 한국조세재정연구원",
-        "en": "Harmonizing a Carbon Tax with the ETS — Korea Institute of Public Finance"
-      }
-    },
-    {
-      "when": "2019.05.01 – 2020.04.30",
-      "text": {
-        "ko": "한국 탄소시장의 정책효과 예측 모형 개발 — 한국연구재단",
-        "en": "Developing a Model to Forecast Policy Effects in the Korean Carbon Market — National Research Foundation of Korea"
-      }
-    },
-    {
-      "when": "2017.04.27 – 2017.09.22",
-      "text": {
-        "ko": "수산분야 관세철폐 효과 및 보호수단 효과분석 — 해양수산부",
-        "en": "Effects of Tariff Elimination and Protective Measures in the Fisheries Sector — Ministry of Oceans and Fisheries"
-      }
-    },
-    {
-      "when": "2016.10.27 – 2016.12.26",
-      "text": {
-        "ko": "온실가스 감축요소 분석방법 마련 — 한국환경공단",
-        "en": "Developing Analytical Methods for GHG Abatement Factors — Korea Environment Corporation"
-      }
-    }
-  ],
-  "awards": [
-    {
-      "when": "2021.12.31",
-      "text": {
-        "ko": "부총리 표창",
-        "en": "Commendation from the Deputy Prime Minister"
-      }
-    },
-    {
-      "when": "2021.12.31",
-      "text": {
-        "ko": "장관표창",
-        "en": "Ministerial Commendation"
-      }
-    },
-    {
-      "when": "2015.06.05",
-      "text": {
-        "ko": "환경보전정책 수립 공로 표창장",
-        "en": "Certificate of Commendation for Contribution to Environmental Conservation Policy"
-      }
-    }
-  ],
+    ]
+  },
   "scholar_id": "a239GDoAAAAJ",
   "orcid": ""
 }
