@@ -13,6 +13,7 @@ append it to publications_manual.json.
 """
 import json
 import re
+import signal
 import sys
 import time
 import urllib.parse
@@ -26,10 +27,11 @@ PROFILE = ROOT / "data" / "profile.json"
 MANUAL = ROOT / "data" / "publications_manual.json"   # list copied from the faculty page
 OUT = ROOT / "data" / "publications.json"
 
-FILL_DETAILS = True      # fetch authors/venue per paper (more requests, higher block risk)
+FILL_DETAILS = False     # fetch authors per paper (many more requests, higher block risk)
 SLEEP_SECONDS = 1.5      # pause between per-paper requests
+SCHOLAR_BUDGET = 600     # seconds; give up on Google Scholar after this and keep old data
 MATCH_THRESHOLD = 0.85   # fuzzy title similarity to treat two entries as the same paper
-APPEND_UNMATCHED = True  # also list fetched papers that are not in the manual list
+APPEND_UNMATCHED = False # True: also list fetched papers that are not in the manual list
 BASE_SOURCE = "Hongik Univ. faculty page"
 
 
@@ -41,10 +43,13 @@ def log(msg):
 def from_scholar(scholar_id):
     try:
         from scholarly import scholarly
-    except ImportError:
-        log("scholarly is not installed; skipping Google Scholar")
+    except ImportError as exc:
+        log(f"scholarly could not be imported ({exc}); skipping Google Scholar")
         return None
 
+    scholarly.set_retries(2)
+    scholarly.set_timeout(20)
+    log("Contacting Google Scholar...")
     author = scholarly.search_author_id(scholar_id)
     author = scholarly.fill(author, sections=["basics", "indices", "publications"])
 
@@ -139,6 +144,23 @@ def norm(s):
     return re.sub(r"[^0-9a-z가-힣]", "", (s or "").lower())
 
 
+def title_keys(title):
+    """Normalized variants of a title: as is, without a leading [tag], and
+    split into the Korean part and the parenthesized English part."""
+    t = re.sub(r"^\s*\[[^\]]*\]\s*", "", title or "")
+    keys = {norm(title), norm(t)}
+    m = re.match(r"^(.*?)\s*\(([^()]{15,})\)\s*$", t)
+    if m:
+        keys.update({norm(m.group(1)), norm(m.group(2))})
+    return [k for k in keys if k]
+
+
+def similar(a, b):
+    if min(len(a), len(b)) >= 12 and (a in b or b in a):
+        return 1.0
+    return SequenceMatcher(None, a, b).ratio()
+
+
 def merge(manual, fetched):
     """Keep the manual list (from the faculty page) as the base.
 
@@ -148,14 +170,13 @@ def merge(manual, fetched):
     """
     out, used, dup = [], set(), set()
     for m in manual:
-        keys = [norm(m.get("title")), norm(m.get("title_en"))]
-        keys = [k for k in keys if k]
+        keys = title_keys(m.get("title")) + title_keys(m.get("title_en"))
         best_i, best_score = None, 0.0
         for i, f in enumerate(fetched):
-            fk = norm(f.get("title"))
-            if not fk:
+            fks = title_keys(f.get("title"))
+            if not fks:
                 continue
-            score = max(SequenceMatcher(None, k, fk).ratio() for k in keys)
+            score = max(similar(k, fk) for k in keys for fk in fks)
             if score >= MATCH_THRESHOLD:
                 dup.add(i)          # another version of a listed paper: never append it
             if i in used:
@@ -186,10 +207,16 @@ def main():
 
     result = None
     if scholar_id:
+        def _timeout(signum, frame):
+            raise TimeoutError(f"no answer within {SCHOLAR_BUDGET} s")
+        signal.signal(signal.SIGALRM, _timeout)
+        signal.alarm(SCHOLAR_BUDGET)
         try:
             result = from_scholar(scholar_id)
         except Exception as exc:
             log(f"Google Scholar failed: {exc}")
+        finally:
+            signal.alarm(0)
     if (not result or not result["items"]) and orcid:
         try:
             result = from_openalex(orcid)
