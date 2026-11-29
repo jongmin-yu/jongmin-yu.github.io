@@ -54,13 +54,13 @@
   "themes": {
     "ko": [
       "미시응용경제학 전반",
-      "환경 (배출권 거래제, 환경보험 등 기타 녹색금융 관련 이슈, 토지 및 도시환경)",
+      "환경 (배출권 거래제(Emission Trading Scheme), 환경보험 등 기타 녹색금융 관련 이슈, 토지 및 도시환경)",
       "에너지 (신재생에너지 공급의무화 제도(Renewable Portfolio Standard), 신재생에너지 연료 혼합의무화 제도(Renewable Fuel Standard)), 에너지파생상품",
       "기타 일반상품시장 (비트코인, 골드 등)"
     ],
     "en": [
       "Applied microeconomics in general",
-      "Environment (emissions trading, environmental insurance and other green-finance issues, land and urban environment)",
+      "Environment (Emission Trading Scheme, environmental insurance and other green-finance issues, land and urban environment)",
       "Energy (Renewable Portfolio Standard, Renewable Fuel Standard), energy derivatives",
       "Other commodity markets (Bitcoin, gold, etc.)"
     ]
