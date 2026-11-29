@@ -1,12 +1,24 @@
-name: Update publications
+name: Update publications and CV
 
 on:
   schedule:
     - cron: "17 3 * * 1"   # every Monday 03:17 UTC
   workflow_dispatch:        # manual run from the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - "data/profile.json"
+      - "data/publications_manual.json"
+      - "scripts/**"
+      - "cv/*.jpg"
+      - ".github/workflows/update-publications.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-site
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -19,20 +31,27 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install dependencies
-        run: pip install scholarly "bibtexparser<2" "httpx<0.28"
+      - name: Install fonts and dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-nanum fonts-liberation
+          pip install scholarly "bibtexparser<2" "httpx<0.28" weasyprint
 
       - name: Fetch publications
         run: python -u scripts/update_publications.py
+
+      - name: Build CV PDFs
+        run: python -u scripts/build_cv.py
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/publications.json
+          git add data/publications.json cv/
           if git diff --cached --quiet; then
             echo "Nothing to commit"
           else
-            git commit -m "Update publications"
+            git commit -m "Update publications and CV"
+            git pull --rebase
             git push
           fi
