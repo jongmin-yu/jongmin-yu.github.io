@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "source": "Hongik Univ. faculty page · Google Scholar",
   "metrics": {
     "citations": 537,
@@ -262,7 +262,9 @@
       "kind": "journal",
       "title": "한국 배출권거래제 1차 계획기간 중 배출권 차입한도 효과 분석",
       "title_en": "Effects of the Borrowing Limit in Phase 1 of the Korean ETS",
-      "venue": "한국기후변화학회지"
+      "venue": "한국기후변화학회지",
+      "citations": 0,
+      "url": ""
     },
     {
       "year": 2018,
@@ -302,7 +304,9 @@
       "month": 8,
       "kind": "journal",
       "title": "Carbon price interaction between allocated permits",
-      "venue": "Operational Research"
+      "venue": "Operational Research",
+      "citations": 0,
+      "url": ""
     },
     {
       "year": 2017,
@@ -335,7 +339,9 @@
       "month": 11,
       "kind": "conference",
       "title": "Market Linkage of an Emissions Trading Scheme with a Renewable Credits",
-      "venue": "2016 International Conference on Climate Finance and Industry"
+      "venue": "2016 International Conference on Climate Finance and Industry",
+      "citations": 0,
+      "url": ""
     },
     {
       "year": 2016,
@@ -368,7 +374,9 @@
       "kind": "journal",
       "title": "배출권 시장안정화 정책수립 방향 및 쟁점",
       "title_en": "Directions and Issues in Designing ETS Market Stabilization Policy",
-      "venue": "환경정책"
+      "venue": "환경정책",
+      "citations": 0,
+      "url": ""
     },
     {
       "year": 2015,
@@ -404,7 +412,9 @@
       "month": 6,
       "kind": "conference",
       "title": "The Most Politically Popular Environmental Regulation",
-      "venue": "2015 한국환경경제학회 하계정기학술대회 논문집"
+      "venue": "2015 한국환경경제학회 하계정기학술대회 논문집",
+      "citations": 0,
+      "url": ""
     },
     {
       "year": 2015,
@@ -432,7 +442,9 @@
       "kind": "conference",
       "title": "ETS 및 RPS 시장연계 모델연구",
       "title_en": "Model Study on Linking the ETS and RPS Markets",
-      "venue": "경제학공동학술대회 논문 자료집"
+      "venue": "경제학공동학술대회 논문 자료집",
+      "citations": 0,
+      "url": ""
     },
     {
       "year": 2015,
