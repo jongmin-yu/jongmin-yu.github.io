@@ -11,6 +11,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -22,7 +23,7 @@ jobs:
         run: pip install scholarly "bibtexparser<2" "httpx<0.28"
 
       - name: Fetch publications
-        run: python scripts/update_publications.py
+        run: python -u scripts/update_publications.py
 
       - name: Commit changes
         run: |
