@@ -111,7 +111,8 @@
     $("title").textContent = pick(p.title);
     $("affiliation").textContent = pick(p.affiliation);
     $("bio").textContent = pick(p.bio);
-    document.title = name || "Jongmin Yu";
+    document.title = state.lang === "ko" ? "유종민 (Jongmin Yu) | 홍익대학교 경제학부 교수"
+                                         : "Jongmin Yu | Department of Economics, Hongik University";
 
     const links = $("links"); clear(links);
     (p.links || []).forEach((l) => {
